@@ -667,6 +667,9 @@ ghcr.io/mattgrayling/jax-snana:latest
 ghcr.io/nuclear-multimessenger-astronomy/survey-sim:latest
 # roman-slitless — Roman WFI prism and grism spectral extraction
 ghcr.io/skyportal/roman-slitless:latest
+# skydiff — Image subtraction and Roman WFI forced photometry in Rust, for CPUs and GPUs
+ghcr.io/boom-astro/skydiff:latest
+ghcr.io/boom-astro/skydiff-gpu:latest
 
 #intel
 intel/oneapi-hpckit
